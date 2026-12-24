@@ -1,7 +1,9 @@
 # Compute-Location Multi-Objective Optimization
 
+
+
 Code, inputs, and results for *Multi-Objective Optimization of Computation Offloading in Space
-Systems* (Thummala, Winton, Mittal, Falco).
+Systems*, Developed by Parth Mittal.
 
 The framework has two stages. Stage 1 pre-screens and ranks candidate flight-computer processors
 under technology-readiness and radiation gates. Stage 2 optimizes the routing policy that splits a
